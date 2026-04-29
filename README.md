@@ -1,0 +1,2 @@
+# synex-website
+ai 
